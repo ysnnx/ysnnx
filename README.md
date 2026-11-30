@@ -16,6 +16,6 @@
  <a href="https://www.youtube.com/@ysnnx" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
  <a href = "mailto:yancarloslima79@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 
-<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNm14bzF0ZnoxcXJ2bHpsbnc3dmJranRyNW91NjBma2c5b3NpMmlyNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QtZSl6mcqfmvCBI2cb/giphy.gif" width="120">
+<img src="https://tenor.com/bsGu7oY3iMs.gif" width="120">
 
 </div>
