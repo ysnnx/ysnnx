@@ -1,8 +1,5 @@
 <div style="display: inline_block"><br>
-
-![Meu GIF](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXp2MzVxZ2dnbzFjcDViZ3ZobXZjd3NrcmUwY2JpeXUxd20yYXRsMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QtZSl6mcqfmvCBI2cb/giphy.gif)
   
-
 <h2><strong>⚙️Linguagens e Ferramentas que Utilizo:</strong></h2>
   
   <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
@@ -18,5 +15,7 @@
 <div> 
  <a href="https://www.youtube.com/@ysnnx" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
  <a href = "mailto:yancarloslima79@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+
+<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNm14bzF0ZnoxcXJ2bHpsbnc3dmJranRyNW91NjBma2c5b3NpMmlyNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QtZSl6mcqfmvCBI2cb/giphy.gif" width="120">
 
 </div>
